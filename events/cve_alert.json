@@ -1,0 +1,8 @@
+{
+  "type": "CVE_ALERT",
+  "timestamp": "2025-08-11T10:23:46.050205",
+  "source": "securityfeed",
+  "payload": {
+    "cvss": 9.4
+  }
+}

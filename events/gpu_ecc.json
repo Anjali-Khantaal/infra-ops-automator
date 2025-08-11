@@ -1,0 +1,8 @@
+{
+  "type": "GPU_ECC_ERROR",
+  "timestamp": "2025-08-11T10:23:46.050207",
+  "source": "gpu-monitor",
+  "payload": {
+    "count": 2
+  }
+}

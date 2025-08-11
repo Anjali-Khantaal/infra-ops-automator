@@ -1,0 +1,8 @@
+{
+  "type": "KERNEL_UPDATE_AVAILABLE",
+  "timestamp": "2025-08-11T10:23:46.050196",
+  "source": "oswatcher",
+  "payload": {
+    "severity": 4
+  }
+}

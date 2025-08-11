@@ -1,0 +1,23 @@
+workflows:
+  - when:
+      event_type: "KERNEL_UPDATE_AVAILABLE"
+      conditions:
+        severity: ">=3"
+    target_filter:
+      resource_types: ["baremetal", "gpu"]
+      any_tags: ["compute"]
+    workflow: "KernelUpdateWorkflow"
+
+  - when:
+      event_type: "CVE_ALERT"
+      conditions:
+        cvss: ">=9.0"
+    target_filter:
+      any_tags: ["prod"]
+    workflow: "SecurityPatchWorkflow"
+
+  - when:
+      event_type: "GPU_ECC_ERROR"
+    target_filter:
+      resource_types: ["gpu"]
+    workflow: "GpuEccRemediationWorkflow"

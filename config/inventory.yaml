@@ -1,0 +1,29 @@
+nodes:
+  - id: "1"
+    hostname: "compute-01"
+    resource_type: "baremetal"
+    tags: ["compute", "prod"]
+    os: "ubuntu"
+    kernel: "5.15.0"
+    state: "ready"
+  - id: "2"
+    hostname: "gpu-01"
+    resource_type: "gpu"
+    tags: ["compute", "ml"]
+    os: "ubuntu"
+    kernel: "6.2.0"
+    state: "ready"
+  - id: "3"
+    hostname: "cloud-vm-01"
+    resource_type: "cloud"
+    tags: ["burst", "prod"]
+    os: "rocky"
+    kernel: "5.14.0"
+    state: "ready"
+  - id: "4"
+    hostname: "container-host-01"
+    resource_type: "container"
+    tags: ["services"]
+    os: "debian"
+    kernel: "6.1.0"
+    state: "ready"
