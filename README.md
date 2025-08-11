@@ -44,6 +44,18 @@ Artifacts will appear as:
 - `reports/runs_by_workflow.png`
 - `reports/avg_duration.png`
 
+## Visual snapshots
+Charts are in `reports/`. Regenerate them with:
+```bash
+python ops.py visualize --out reports
+```
+![Events by Type](reports/events_by_type.png)
+
+![Run Outcomes by Workflow](reports/runs_by_workflow.png)
+
+![Average Run Duration (s)](reports/avg_duration.png)
+  
+
 ## Configuration
 - `config/inventory.yaml` – nodes with `resource_type`, `tags`, etc.
 - `config/rules.yaml` – maps `event_type` + conditions to a workflow and target filter.
